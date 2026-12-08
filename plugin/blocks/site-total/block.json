@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lumo-view-pulse/site-total",
+	"title": "Site Total",
+	"category": "widgets",
+	"textdomain": "lumo-view-pulse",
+	"attributes": {
+		"period": { "type": "string", "default": "total" }
+	},
+	"render": "file:./render.php"
+}

@@ -1,0 +1,84 @@
+/* Order by views sits inside the panel padding, not on the panel edges. */
+.elementor-control.elementor-control-lumovipu_order_views,
+.elementor-control.elementor-control-lumovipu_order_period {
+	background: transparent;
+	border: 0;
+	border-radius: 0;
+	margin-top: 0;
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+.elementor-control.elementor-control-lumovipu_order_views {
+	margin-top: 8px;
+	padding-bottom: 15px;
+}
+
+.elementor-control.elementor-control-lumovipu_order_views .elementor-control-content,
+.elementor-control.elementor-control-lumovipu_order_period .elementor-control-content {
+	background: #edf1ff;
+	border: 1px solid #7a9bff;
+	border-radius: 8px;
+	padding: 12px;
+}
+
+.elementor-control.elementor-control-lumovipu_order_views .elementor-control-field,
+.elementor-control.elementor-control-lumovipu_order_period .elementor-control-field {
+	flex-wrap: wrap;
+}
+
+.elementor-control.elementor-control-lumovipu_order_views .elementor-control-input-wrapper,
+.elementor-control.elementor-control-lumovipu_order_period .elementor-control-input-wrapper {
+	flex: 1 1 100%;
+	width: 100%;
+	max-width: 100%;
+}
+
+.elementor-control.elementor-control-lumovipu_order_views .elementor-control-field,
+.elementor-control.elementor-control-lumovipu_order_period .elementor-control-field {
+	flex-direction: column;
+	align-items: stretch;
+	gap: 6px;
+}
+
+.elementor-control.elementor-control-lumovipu_order_views .elementor-control-title,
+.elementor-control.elementor-control-lumovipu_order_period .elementor-control-title {
+	width: 100%;
+	max-width: 100%;
+}
+
+.elementor-control.elementor-control-lumovipu_order_views .elementor-control-input-wrapper,
+.elementor-control.elementor-control-lumovipu_order_period .elementor-control-input-wrapper {
+	width: 100%;
+	max-width: 100%;
+}
+
+.elementor-control.elementor-control-lumovipu_order_views .elementor-control-title {
+	color: #0a35f0;
+	font-weight: 600;
+}
+
+.elementor-control.elementor-control-lumovipu_order_views .elementor-control-field-description {
+	color: #334155;
+	padding-top: 6px;
+}
+
+.elementor-control.elementor-control-lumovipu_order_views:has(+ .elementor-control-lumovipu_order_period:not(.elementor-hidden-control)) {
+	padding-bottom: 0;
+}
+
+.elementor-control.elementor-control-lumovipu_order_views:has(+ .elementor-control-lumovipu_order_period:not(.elementor-hidden-control)) .elementor-control-content {
+	border-bottom: 0;
+	border-radius: 8px 8px 0 0;
+	padding-bottom: 8px;
+}
+
+.elementor-control.elementor-control-lumovipu_order_period:not(.elementor-hidden-control) {
+	padding-bottom: 15px;
+}
+
+.elementor-control.elementor-control-lumovipu_order_period:not(.elementor-hidden-control) .elementor-control-content {
+	border-top: 0;
+	border-radius: 0 0 8px 8px;
+	padding-top: 4px;
+}

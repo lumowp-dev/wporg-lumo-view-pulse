@@ -1,0 +1,92 @@
+/**
+ * Widget form switches (Appearance → Widgets / Customizer).
+ *
+ * @package LumoViewPulse
+ */
+
+.lvp-widget-form {
+	--lvp-primary-50: #edf1ff;
+	--lvp-primary-600: #1a43e6;
+	--lvp-neutral-200: #e2e8f0;
+	--lvp-neutral-300: #cbd5e1;
+	--lvp-neutral-700: #334155;
+}
+
+.lvp-widget-form .lvp-widget-switches {
+	display: grid;
+	gap: 6px;
+	margin: 0 0 12px;
+}
+
+.lvp-widget-form .lvp-switch {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0;
+	cursor: pointer;
+}
+
+.lvp-widget-form .lvp-switch-input {
+	position: absolute !important;
+	width: 1px !important;
+	height: 1px !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	opacity: 0 !important;
+	appearance: none !important;
+	-webkit-appearance: none !important;
+	pointer-events: none;
+}
+
+.lvp-widget-form .lvp-switch-input::before,
+.lvp-widget-form .lvp-switch-input:checked::before {
+	content: none !important;
+	display: none !important;
+}
+
+.lvp-widget-form .lvp-switch-slider {
+	position: relative;
+	width: 36px;
+	height: 20px;
+	flex-shrink: 0;
+	background: var(--lvp-neutral-300);
+	border-radius: 20px;
+	transition: background 0.2s ease;
+}
+
+.lvp-widget-form .lvp-switch-slider::before {
+	content: "";
+	position: absolute;
+	width: 14px;
+	height: 14px;
+	left: 3px;
+	top: 3px;
+	background: #fff;
+	border-radius: 50%;
+	transition: transform 0.2s ease;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.lvp-widget-form .lvp-switch-input:checked + .lvp-switch-slider {
+	background: var(--lvp-primary-600);
+}
+
+.lvp-widget-form .lvp-switch-input:checked + .lvp-switch-slider::before {
+	transform: translateX(16px);
+}
+
+.lvp-widget-form .lvp-switch-label strong {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--lvp-neutral-700);
+}
+
+[dir="rtl"] .lvp-widget-form .lvp-switch-slider::before {
+	left: auto;
+	right: 3px;
+}
+
+[dir="rtl"] .lvp-widget-form .lvp-switch-input:checked + .lvp-switch-slider::before {
+	transform: translateX(-16px);
+}

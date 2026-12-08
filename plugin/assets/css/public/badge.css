@@ -1,0 +1,90 @@
+/**
+ * Frontend badge and top lists (dark suit plum).
+ *
+ * @package LumoViewPulse
+ */
+
+.lvp-badge {
+	display: inline-flex;
+	align-items: center;
+	margin: 10px 0;
+	font-family: inherit;
+	font-size: 0.875em;
+	line-height: 1.3;
+	color: #2a1324;
+}
+
+.lvp-badge-inner {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	padding: 6px 12px;
+	border-radius: 999px;
+	background: linear-gradient(135deg, #f3eef1 0%, #e4dbe0 100%);
+	border: 1px solid #c8b6bf;
+	box-shadow: 0 2px 8px -4px rgba(75, 36, 63, 0.35);
+}
+
+.lvp-badge-icon {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	font-family: dashicons !important;
+	color: #4b243f;
+}
+
+.lvp-badge-label {
+	color: #3a1b31;
+	font-weight: 600;
+}
+
+.lvp-badge-count {
+	font-weight: 700;
+	color: #1c0d18;
+	font-variant-numeric: tabular-nums;
+}
+
+.lvp-top {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.lvp-top-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	padding: 11px 0;
+	border-bottom: 1px solid #e2e8f0;
+}
+
+.lvp-top-item:last-child {
+	border-bottom: 0;
+}
+
+.lvp-top-item a {
+	color: inherit;
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.lvp-top-item a:hover {
+	color: #4b243f;
+	text-decoration: underline;
+}
+
+.lvp-top-count {
+	flex-shrink: 0;
+	display: inline-flex;
+	min-width: 2rem;
+	justify-content: center;
+	padding: 3px 9px;
+	border-radius: 999px;
+	background: #f3eef1;
+	color: #3a1b31;
+	font-size: 0.8125em;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+	border: 1px solid #c8b6bf;
+}

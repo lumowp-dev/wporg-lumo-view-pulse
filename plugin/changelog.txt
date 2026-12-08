@@ -1,0 +1,66 @@
+= Changelog =
+
+All notable changes are documented in this file.
+
+= 1.16.1 - 2026-09-26 =
+
+* Improved - Order by views sits inset in the widget panel, with the label above the dropdown
+
+= 1.16.0 - 2026-09-26 =
+
+* Added - Order by views control on JetEngine Listing Grid and Map Listing, and on Lumo Pro Toolkit Listing Grid, Loop Grid, and Loop Carousel
+
+= 1.15.1 =
+
+* Added - First public release on WordPress.org
+
+= 1.15.0 =
+
+* Changed - Settings header uses a compact view-and-pulse icon
+
+= 1.14.0 =
+
+* Changed - PHP functions, hooks, options, AJAX actions, shortcodes, and database tables now use a unique lumovipu prefix
+* Changed - Builder query sorting uses orderby=lumovipu_views
+
+= 1.13.0 =
+
+* Changed - Remaining admin ticks now use the same switches as the rest of the settings screens
+
+= 1.12.0 =
+
+* Security - Hit tokens are bound to the specific post, term, or archive being counted
+* Security - Public view totals are returned only for content visitors can already open
+* Changed - Admin menu icon CSS and JS are enqueued instead of printed inline
+
+= 1.11.0 =
+
+* Added - Boost tab and list-screen Add views controls to raise all-time totals for popular-list placement
+
+= 1.10.2 =
+
+* Improved - Pulse top-content table sits flush in its section with quieter rank and view columns
+
+= 1.10.0 =
+
+* Changed - Settings screens now use electric-blue actions and slate section chrome
+* Improved - Plugin title, status badge, and sidebar navigation follow the same header layout as other Lumo settings pages
+
+= 1.9.0 =
+
+* Improved - Every settings tab now opens with a title card, a short description, and section headers
+* Improved - Setup, Reports, Tools, and Settings use labels on the left and switches on the right
+* Improved - Pulse totals, Tools health, and Integrations use the same card layout
+
+= 1.8.0 =
+
+* Added - Quick Setup on the Setup tab for store, blog, or all public types
+* Added - Content type cards with separate Count and Badge switches
+* Changed - Counting, Display, Emails, and Integrations now live inside Setup, Reports, and Settings
+* Fixed - Selected type and role chips no longer show a broken WordPress checkbox
+
+= 1.0.0 =
+
+* Added - Cache-safe view counting for posts, pages, and products
+* Added - Pulse dashboard, reports, and digest emails
+* Added - Import tools, storefront badges, shortcodes, and builder integrations

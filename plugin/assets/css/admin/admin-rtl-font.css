@@ -1,0 +1,36 @@
+/**
+ * RTL font and Persian numerals.
+ *
+ * @package LumoViewPulse
+ */
+
+@font-face {
+	font-family: "YekanX";
+	src: url("../../font/YekanX-Medium.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+[dir="rtl"] .lvp-settings-wrap {
+	font-family: "YekanX", Tahoma, Arial, sans-serif !important;
+	-moz-font-feature-settings: "ss02";
+	-webkit-font-feature-settings: "ss02";
+	font-feature-settings: "ss02";
+}
+
+[dir="rtl"] .lvp-settings-wrap,
+[dir="rtl"] .lvp-settings-wrap input,
+[dir="rtl"] .lvp-settings-wrap textarea,
+[dir="rtl"] .lvp-settings-wrap button {
+	font-family: "YekanX", Tahoma, Arial, sans-serif !important;
+	-moz-font-feature-settings: "ss02";
+	-webkit-font-feature-settings: "ss02";
+	font-feature-settings: "ss02";
+}
+
+[dir="rtl"] .lvp-settings-wrap .dashicons,
+[dir="rtl"] .lvp-settings-wrap .fas {
+	font-family: dashicons, "Font Awesome 6 Free" !important;
+	font-feature-settings: normal;
+}

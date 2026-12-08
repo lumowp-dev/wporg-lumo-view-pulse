@@ -1,0 +1,28 @@
+/**
+ * Boost tab extras.
+ *
+ * @package LumoViewPulse
+ */
+
+.lvp-col-check {
+	width: 52px;
+	vertical-align: middle;
+	text-align: center;
+}
+
+.lvp-col-check .lvp-switch {
+	justify-content: center;
+}
+
+.lvp-section-content > .lvp-boost-toolbar {
+	padding-bottom: 8px;
+}
+
+.lvp-section-content > .lvp-boost-custom-label {
+	padding-top: 4px;
+	padding-bottom: 6px;
+}
+
+.lvp-section-content > .lvp-boost-custom {
+	padding-top: 0;
+}

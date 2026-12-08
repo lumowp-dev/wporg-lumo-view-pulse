@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lumo-view-pulse/views",
+	"title": "View Count",
+	"category": "widgets",
+	"textdomain": "lumo-view-pulse",
+	"attributes": {
+		"period": { "type": "string", "default": "" },
+		"force": { "type": "boolean", "default": false }
+	},
+	"render": "file:./render.php"
+}

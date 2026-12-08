@@ -1,0 +1,10 @@
+/**
+ * Pulse tab — uses lvp-dash-stat from admin-base (SmartChat pattern).
+ *
+ * @package LumoViewPulse
+ * @version 1.3.0
+ */
+
+.lvp-tab-content > #lvp-kpi-grid.lvp-stat-cards {
+	margin: 0;
+}

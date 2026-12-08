@@ -1,0 +1,215 @@
+/**
+ * Boost modal and presets (list screens + settings tab).
+ *
+ * @package LumoViewPulse
+ */
+
+.lvp-boost-col-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 22px;
+	height: 22px;
+	margin-inline-start: 6px;
+	padding: 0;
+	border: 1px solid #d8e2ff;
+	border-radius: 6px;
+	background: #edf1ff;
+	color: #0a35f0;
+	cursor: pointer;
+	vertical-align: middle;
+}
+
+.lvp-boost-col-btn .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+}
+
+.lvp-boost-col-btn:hover {
+	background: #0a35f0;
+	border-color: #0a35f0;
+	color: #fff;
+}
+
+.column-lumovipu_views .lvp-col-views {
+	font-variant-numeric: tabular-nums;
+	font-weight: 600;
+}
+
+.lvp-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	display: none;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+}
+
+.lvp-modal.active {
+	display: flex !important;
+}
+
+.lvp-modal-overlay {
+	position: absolute;
+	inset: 0;
+	background: rgba(15, 23, 42, 0.5);
+}
+
+.lvp-modal-content {
+	position: relative;
+	z-index: 2;
+	width: 100%;
+	max-width: 480px;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 24px 48px -20px rgba(15, 23, 42, 0.35);
+	overflow: hidden;
+}
+
+.lvp-modal-header,
+.lvp-modal-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 14px 20px;
+	background: #f8fafc;
+}
+
+.lvp-modal-header {
+	border-bottom: 1px solid #e2e8f0;
+}
+
+.lvp-modal-header h3 {
+	margin: 0;
+	font-size: 16px;
+	font-weight: 700;
+}
+
+.lvp-modal-close {
+	width: 28px;
+	height: 28px;
+	border: 0;
+	background: transparent;
+	font-size: 22px;
+	line-height: 1;
+	color: #64748b;
+	cursor: pointer;
+	border-radius: 6px;
+}
+
+.lvp-modal-close:hover {
+	background: #fee2e2;
+	color: #dc2626;
+}
+
+.lvp-modal-body {
+	padding: 18px 20px 20px;
+}
+
+.lvp-modal-footer {
+	border-top: 1px solid #e2e8f0;
+	justify-content: flex-end;
+}
+
+.lvp-boost-target {
+	margin: 0 0 8px;
+	font-weight: 700;
+	color: #1e293b;
+}
+
+.lvp-boost-note {
+	margin: 0 0 14px;
+	font-size: 13px;
+	line-height: 1.5;
+	color: #64748b;
+}
+
+.lvp-boost-presets {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 14px;
+}
+
+.lvp-boost-preset {
+	appearance: none;
+	border: 1.5px solid #e2e8f0;
+	background: #fff;
+	color: #334155;
+	border-radius: 999px;
+	padding: 7px 12px;
+	font-size: 13px;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.lvp-boost-preset:hover,
+.lvp-boost-preset.is-active {
+	border-color: #1f4fff;
+	background: #1f4fff;
+	color: #fff;
+}
+
+.lvp-boost-custom-label {
+	display: block;
+	margin: 0 0 6px;
+	font-size: 12px;
+	font-weight: 600;
+	color: #64748b;
+}
+
+.lvp-boost-custom {
+	width: 100%;
+	max-width: 200px;
+	padding: 8px 10px;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+}
+
+.lvp-btn,
+.lvp-btn-save {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 9px 14px;
+	border-radius: 8px;
+	border: 0;
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.lvp-btn {
+	background: #fff;
+	border: 1px solid #cbd5e1;
+	color: #334155;
+}
+
+.lvp-btn-save {
+	background: #22c55e;
+	color: #fff;
+}
+
+.lvp-boost-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	padding: 16px 22px 12px;
+}
+
+.lvp-boost-search {
+	min-width: 220px;
+	padding: 8px 10px;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+}
+
+.lvp-boost-type {
+	min-width: 140px;
+	padding: 8px 10px;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+}

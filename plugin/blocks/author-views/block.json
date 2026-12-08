@@ -1,0 +1,9 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lumo-view-pulse/author-views",
+	"title": "Author Views",
+	"category": "widgets",
+	"textdomain": "lumo-view-pulse",
+	"render": "file:./render.php"
+}
